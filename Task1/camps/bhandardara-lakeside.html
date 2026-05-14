@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camp Details | Campbuddy</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo campbuddy-logo">
+            <span class="outline-text">C</span>
+            <span class="tent-icon"><i class="fa-solid fa-tent"></i></span>
+            <span class="outline-text">MPBUDDY</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../camps.html" class="active">Camps</a></li>
+                <li><a href="../treks.html">Treks</a></li>
+                <li><a href="../blog.html">Blog</a></li>
+                <li><a href="../about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="details-container">
+        <div class="details-top fade-in">
+            <div class="details-left">
+                <div class="main-image">
+                    <img src="../images/img_8.jpg" alt="Bhandardara Lakeside Camp">
+                </div>
+                <div class="checkin-info">
+                    <span><i class="fa-regular fa-clock"></i> Check-in: <strong>03:00 PM</strong></span>
+                    <span><i class="fa-regular fa-clock"></i> Check-out: <strong>11:00 AM</strong></span>
+                </div>
+            </div>
+            
+            <div class="details-right">
+                <h1 class="camp-title">Bhandardara Lakeside Camp</h1>
+                <div class="badges">
+                    <span class="badge blue-badge">LAKE TOUCH</span>
+                    <span class="badge orange-badge">STARGAZING</span>
+                </div>
+                
+                <div class="booking-widget">
+                    <p class="select-date-text">Select Check-in Date</p>
+                    <div class="calendar-dummy">
+                        <div class="cal-header">« &nbsp; May 2026 &nbsp; »</div>
+                        <div class="cal-days-header">
+                            <span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span><span>Su</span>
+                        </div>
+                        <div class="cal-days" id="calendarDays">
+                            <span class="disabled">27</span><span class="disabled">28</span><span class="disabled">29</span><span class="disabled">30</span><span>1</span><span>2</span><span>3</span>
+                            <span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                            <span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span class="selected">16</span><span>17</span>
+                        </div>
+                    </div>
+                    
+                    <div class="ticket-box">
+                        <div class="ticket-header">Camping Tents <i class="fa-solid fa-circle-info"></i></div>
+                        <div class="ticket-content">
+                            <div class="ticket-icon"><img src="../images/img_14.png" alt="Tent" width="40"></div>
+                            <div class="ticket-price">
+                                <span class="old-p">₹1099</span> <span class="new-p">₹1199</span> <span class="per-adult">Per Adult</span><br>
+                                <span class="pay-lock">Pay ₹499 & lock this price</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="book-now-btn hover-grow">BOOK NOW</button>
+                    <p class="need-help">Need assistance? Call us on <strong>+91 9315 818 031</strong></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="details-middle fade-in">
+            <div class="details-left">
+                <div class="banner-ad">
+                    <div class="banner-content">
+                        <h2>INTERESTED IN</h2>
+                        <p>Explore Pawna Riverside Camping</p>
+                    </div>
+                    <div class="banner-price">
+                        <span class="bp">₹1199</span> Per Person
+                    </div>
+                    <button class="banner-btn">Click Here</button>
+                </div>
+                
+                <div class="includes-section">
+                    <div class="section-heading">INCLUDES</div>
+                    <div class="includes-grid">
+                        <div class="include-item"><i class="fa-solid fa-tent"></i><p>Tent Stay (2/3 Sharing)</p></div>
+                        <div class="include-item"><i class="fa-solid fa-bowl-food"></i><p>Evening Snacks</p></div>
+                        <div class="include-item"><i class="fa-solid fa-fire-burner"></i><p>Barbeque</p></div>
+                        <div class="include-item"><i class="fa-solid fa-utensils"></i><p>Dinner (Unlimited)</p></div>
+                        <div class="include-item"><i class="fa-solid fa-mug-hot"></i><p>Breakfast</p></div>
+                        <div class="include-item"><i class="fa-solid fa-music"></i><p>DJ Music</p></div>
+                        <div class="include-item"><i class="fa-solid fa-fire"></i><p>Bonfire</p></div>
+                        <div class="include-item"><i class="fa-solid fa-guitar"></i><p>Live Music</p></div>
+                        <div class="include-item"><i class="fa-solid fa-chess-board"></i><p>Indoor Games</p></div>
+                        <div class="include-item"><i class="fa-solid fa-table-tennis-paddle-ball"></i><p>Outdoor Games</p></div>
+                        <div class="include-item"><i class="fa-solid fa-square-parking"></i><p>Free Parking</p></div>
+                        <div class="include-item"><i class="fa-solid fa-dog"></i><p>Pet-Friendly</p></div>
+                        <div class="include-item"><i class="fa-solid fa-wallet"></i><p>No Hidden Costs</p></div>
+                    </div>
+                </div>
+
+                <div class="tabs-section">
+                    <div class="tabs-header" id="campTabs">
+                        <span class="active" data-target="tab-overview">Overview</span>
+                        <span data-target="tab-itinerary">Itinerary</span>
+                        <span data-target="tab-photogallery">Photogallery</span>
+                        <span data-target="tab-faqs">FAQs</span>
+                        <span data-target="tab-advisory">Advisory</span>
+                    </div>
+                    
+                    <div class="tab-content-container">
+                        <!-- Overview Tab -->
+                        <div id="tab-overview" class="tab-pane active">
+                            <p>Stargazing and lakeside camping at Bhandardara. Experience the pristine waters and cool breeze of this beautiful location.</p>
+                            <p>A 2 days 1-night Pawna Lake Camping on the banks of the beautiful Pawna Lake is here. Take part in this lakeside camping to escape from the hassles of your city life.</p>
+                            <p>Pawna lake is one of the popular artificial lakes located 10 kilometres away from Kamshet on the old Mumbai- Pune highway and is the nearest camping spot near pune. It is a place known for nature, lake and green hills altogether.</p>
+                            <br>
+                            <p><strong>Optional Trekking Activity:</strong><br>
+                            You can also go to Tikona fort early in the morning for hiking. It takes one hour to climb & one hour to descend.</p>
+                        </div>
+                        
+                        <!-- Itinerary Tab -->
+                        <div id="tab-itinerary" class="tab-pane" style="display: none;">
+                            <div class="itinerary-section" style="margin-top: 0;">
+                                <div class="section-heading" style="margin-top: 0;">ITINERARY</div>
+                                <div class="day-badge">DAY 1</div>
+                                <div class="timeline">
+                                    <div class="timeline-item">
+                                        <div class="time-icon"><i class="fa-regular fa-calendar-check"></i></div>
+                                        <div class="time-text"><strong>03:00 PM</strong><br>Checkin to the campsite</div>
+                                    </div>
+                                    <div class="timeline-item">
+                                        <div class="time-icon"><i class="fa-solid fa-mug-hot"></i></div>
+                                        <div class="time-text"><strong>05:00 PM</strong><br>Enjoy the sunset by the lake while evening Snacks are being served</div>
+                                    </div>
+                                    <div class="timeline-item">
+                                        <div class="time-icon"><i class="fa-solid fa-fire-burner"></i></div>
+                                        <div class="time-text"><strong>08:30 PM</strong><br>Unlimited starters will be served</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Photogallery Tab -->
+                        <div id="tab-photogallery" class="tab-pane" style="display: none;">
+                            <div class="photo-grid">
+                                <img src="../images/img_3.jpg" alt="Gallery Image" style="width: 100%; border-radius: 8px;">
+                                <img src="../images/img_15.jpg" alt="Gallery Image" style="width: 100%; border-radius: 8px;">
+                                <img src="../images/img_16.jpg" alt="Gallery Image" style="width: 100%; border-radius: 8px;">
+                            </div>
+                        </div>
+
+                        <!-- FAQs Tab -->
+                        <div id="tab-faqs" class="tab-pane" style="display: none;">
+                            <div class="faq-item">
+                                <h4>Is transport included?</h4>
+                                <p>No, transport is not included in the default package. You can reach the campsite using your own vehicle or public transport.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h4>Are washrooms available?</h4>
+                                <p>Yes, clean and hygienic western/indian washrooms are available at the campsite.</p>
+                            </div>
+                            <div class="faq-item">
+                                <h4>Is it safe for couples and families?</h4>
+                                <p>Absolutely. The campsite is totally safe and there is always a manager present at the property.</p>
+                            </div>
+                        </div>
+
+                        <!-- Advisory Tab -->
+                        <div id="tab-advisory" class="tab-pane" style="display: none;">
+                            <ul style="padding-left: 20px; line-height: 1.8;">
+                                <li>Please carry valid ID proof.</li>
+                                <li>Do not litter the campsite.</li>
+                                <li>Loud music is not allowed after 10 PM.</li>
+                                <li>Follow the instructions of the camp manager.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            <div class="details-right">
+                <div class="map-widget">
+                    <img src="../images/img_4.jpg" alt="Map">
+                </div>
+                <div class="why-us-box">
+                    <div class="why-us-header">Why Weekend Feels</div>
+                    <div class="why-list">
+                        <div class="why-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Actual Location Pictures</strong>
+                                <p>All the images advertised are of the actual campsite.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Partial Payment Options Available</strong>
+                                <p>Book your tour with just advance payment and pay the rest at the time of check-in.</p>
+                            </div>
+                        </div>
+                        <div class="why-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <div>
+                                <strong>Zero Cancellation Policy</strong>
+                                <p>All cancellation requests made 1 day before check-in date will get 100% money back.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Minimal Footer to match the original style across pages -->
+    <footer class="footer" style="margin-top: 50px;">
+        <div class="footer-content">
+            <div class="footer-col fade-in">
+                <div class="logo campbuddy-logo" style="font-size: 24px;">
+                    <span class="outline-text">C</span>
+                    <span class="tent-icon" style="font-size: 28px; top: 2px;"><i class="fa-solid fa-tent"></i></span>
+                    <span class="outline-text">MPBUDDY</span>
+                </div>
+                <p style="margin-top: 15px; color: #ccc;">Your ultimate companion for outdoor adventures.</p>
+            </div>
+            <div class="footer-col fade-in">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../camps.html">Camps</a></li>
+                    <li><a href="../treks.html">Treks</a></li>
+                    <li><a href="../about.html">About Us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom fade-in">
+            <p>&copy; 2026 Campbuddy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

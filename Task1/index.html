@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekend Feels Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="logo campbuddy-logo">
+            <span class="outline-text">C</span>
+            <span class="tent-icon"><i class="fa-solid fa-tent"></i></span>
+            <span class="outline-text">MPBUDDY</span>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="camps.html">Camps</a></li>
+                <li><a href="treks.html">Treks</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero slide-up">
+        <div class="hero-content">
+            <div class="hero-logo-container">
+                <div class="logo campbuddy-logo hero-animated-logo">
+                    <span class="outline-text">C</span>
+                    <span class="tent-icon"><i class="fa-solid fa-tent"></i></span>
+                    <span class="outline-text">MPBUDDY</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-graphics">
+            <i class="fa-solid fa-tent hero-icon"></i>
+            <i class="fa-solid fa-fire hero-icon fire"></i>
+            <i class="fa-solid fa-tent hero-icon"></i>
+        </div>
+        <p class="hero-bottom-text">Your ultimate companion for outdoor adventures.</p>
+    </section>
+
+    <!-- Camps Section -->
+    <section class="camps-section">
+        <h2 class="section-title fade-in">Where to Next?</h2>
+        <div class="camps-grid">
+            <!-- Card 1 -->
+            <div class="camp-card fade-in">
+                <div class="card-img" style="background-image: url('images/img_1.jpg');">
+                    <div class="card-title-overlay">Pawna Lake Camping - W10</div>
+                </div>
+                <div class="card-content">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        <span>4.4 (1855)</span>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-info">
+                            <span class="old-price">₹1399</span>
+                            <span class="discount">29% off</span>
+                            <div class="new-price">₹999 <span class="onwards">onwards</span></div>
+                        </div>
+                        <button class="know-more-btn">Know More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="camp-card fade-in">
+                <div class="card-img" style="background-image: url('images/img_7.jpg');">
+                    <div class="card-title-overlay">Alibaug Beach Camping - W61</div>
+                </div>
+                <div class="card-content">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>4.7 (1296)</span>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-info">
+                            <span class="old-price">₹1499</span>
+                            <span class="discount">40% off</span>
+                            <div class="new-price">₹899 <span class="onwards">onwards</span></div>
+                        </div>
+                        <button class="know-more-btn">Know More</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="camp-card fade-in">
+                <div class="card-img" style="background-image: url('images/img_8.jpg');">
+                    <div class="card-title-overlay">Panshet Dam Camping - W24</div>
+                </div>
+                <div class="card-content">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        <span>4.5 (299)</span>
+                    </div>
+                    <div class="price-row">
+                        <div class="price-info">
+                            <span class="old-price">₹1199</span>
+                            <span class="discount">8% off</span>
+                            <div class="new-price">₹1099 <span class="onwards">onwards</span></div>
+                        </div>
+                        <button class="know-more-btn">Know More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-container fade-in">
+            <button class="view-all-btn">View All Campsites</button>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section">
+        <h2 class="section-title fade-in">Our Blog</h2>
+        <p class="section-subtitle fade-in">Ideas for your next weekend</p>
+        
+        <div class="blog-grid">
+            <div class="blog-card fade-in">
+                <img src="images/img_9.jpg" alt="Ferry" class="blog-img">
+                <div class="blog-content">
+                    <h3 class="blog-title">Mumbai to Alibaug Ferry - Time, Prices & Tickets</h3>
+                    <p class="blog-meta">by Kavita • Oct 29, 2024 at 10:45 am</p>
+                    <p class="blog-excerpt">Alibaug is a seashore jungle gym for India's rich, popular and invigorating Mumbai escape. The much-delayed, much-awaited Mumbai to Alibaug ferry...</p>
+                </div>
+            </div>
+
+            <div class="blog-card fade-in">
+                <img src="images/img_10.jpg" alt="Camping Options" class="blog-img">
+                <div class="blog-content">
+                    <h3 class="blog-title">11 Best Camping Options Near Mumbai and Pune</h3>
+                    <p class="blog-meta">by Sara • Jul 10, 2024 at 4:30 pm</p>
+                    <p class="blog-excerpt">From the picturesque mountains to the natural Konkan coastal strip, Maharashtra is a breathtaking sight. It is a paradise for explorers; the state is renowned...</p>
+                </div>
+            </div>
+        </div>
+        <div class="view-all-container fade-in">
+            <button class="view-all-btn blue">View All Blog Posts</button>
+        </div>
+    </section>
+
+    <!-- Our Experience Section -->
+    <section class="experience-section">
+        <h2 class="section-title fade-in">Our Experience</h2>
+        <div class="stats-container fade-in">
+            <div class="stat-box hover-grow">
+                <i class="fa-solid fa-users"></i>
+                <h3>50,000+</h3>
+                <p>Happy Campers</p>
+            </div>
+            <div class="stat-box hover-grow">
+                <i class="fa-solid fa-tent"></i>
+                <h3>40+</h3>
+                <p>Campsites</p>
+            </div>
+            <div class="stat-box hover-grow">
+                <i class="fa-solid fa-mountain-sun"></i>
+                <h3>100+</h3>
+                <p>Treks Completed</p>
+            </div>
+            <div class="stat-box hover-grow">
+                <i class="fa-solid fa-star"></i>
+                <h3>4.8/5</h3>
+                <p>Average Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Collaboration Section -->
+    <section class="collab-section">
+        <h2 class="section-title fade-in">Our Collaborations</h2>
+        <div class="collab-logos fade-in">
+            <div class="collab-logo hover-grow"><i class="fa-brands fa-google" style="color: #4285F4;"></i> Google</div>
+            <div class="collab-logo hover-grow"><i class="fa-brands fa-amazon" style="color: #FF9900;"></i> Amazon</div>
+            <div class="collab-logo hover-grow"><i class="fa-brands fa-microsoft" style="color: #00A4EF;"></i> Microsoft</div>
+            <div class="collab-logo hover-grow"><i class="fa-brands fa-meta" style="color: #0668E1;"></i> Meta</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-col fade-in">
+                <div class="logo campbuddy-logo" style="font-size: 24px;">
+                    <span class="outline-text">C</span>
+                    <span class="tent-icon" style="font-size: 28px; top: 2px;"><i class="fa-solid fa-tent"></i></span>
+                    <span class="outline-text">MPBUDDY</span>
+                </div>
+                <p style="margin-top: 15px; color: #ccc;">Your ultimate companion for outdoor adventures. Escape the city life and connect with nature.</p>
+            </div>
+            <div class="footer-col fade-in">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="camps.html">Camps</a></li>
+                    <li><a href="treks.html">Treks</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col fade-in">
+                <h3>Contact Us</h3>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fa-solid fa-envelope"></i> hello@campbuddy.com</p>
+                <div class="social-links">
+                    <a href="#" class="hover-grow"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover-grow"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="hover-grow"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom fade-in">
+            <p>&copy; 2026 Campbuddy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://api.whatsapp.com/send?phone=919315818031&text=Hi%20Weekend%20Feels." class="whatsapp-float hover-grow">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
